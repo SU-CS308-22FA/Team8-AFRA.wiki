@@ -1,5 +1,6 @@
 <h1> This is the UML diagram for Sprint 1 </h1>
-![UML](https://user-images.githubusercontent.com/75041108/203496341-7a71c65a-670a-4933-8531-c99c4b1e25eb.png)
+
+<img src="https://user-images.githubusercontent.com/75041108/203496341-7a71c65a-670a-4933-8531-c99c4b1e25eb.png" ></img>
 
 ##These are our sequence diagrams
 
