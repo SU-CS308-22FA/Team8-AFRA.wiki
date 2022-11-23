@@ -14,8 +14,9 @@
 
 
 <h3>Emirhan Özdemir</h3>
-<img src=""> </img>
-<img src=""> </img>
+<img src="https://user-images.githubusercontent.com/66160721/203505043-4b127b1c-b5a9-4793-be4e-01d74cb8d5d1.png"> </img>
+<img src="https://user-images.githubusercontent.com/66160721/203505120-94dbae16-e66d-44bc-8d8a-fe2d97345f6d.png"> </img>
+
 
 <h3>Şevval Karadeniz</h3>
 <img src="https://user-images.githubusercontent.com/106749281/203499668-5ed7cbad-037c-41ed-9dbf-92f347587716.png"> </img>
