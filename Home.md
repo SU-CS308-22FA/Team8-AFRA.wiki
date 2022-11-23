@@ -9,8 +9,8 @@
 <img src="https://user-images.githubusercontent.com/75041108/203496466-5b4d1b9f-6e62-49f8-b405-a9f3f2e5efca.png"> </img>
 
 <h3>Kaan Adalılar</h3>
-![Standings Page](https://user-images.githubusercontent.com/115321382/203497453-8978a283-642f-4df8-ad88-bc838212b0ee.png)
-![Verification Requests](https://user-images.githubusercontent.com/115321382/203497468-d033a7e2-5bb7-412a-932a-f0e87b8177bb.png)
+<img src="https://user-images.githubusercontent.com/115321382/203497453-8978a283-642f-4df8-ad88-bc838212b0ee.png"> </img>
+<img src="https://user-images.githubusercontent.com/115321382/203497468-d033a7e2-5bb7-412a-932a-f0e87b8177bb.png"> </img>
 
 
 <h3>Emirhan Özdemir</h3>
