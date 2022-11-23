@@ -8,3 +8,8 @@
 <img src="https://user-images.githubusercontent.com/75041108/203496452-af3b0184-c76b-417f-901e-5debaa6c43cb.png"> </img>
 <img src="https://user-images.githubusercontent.com/75041108/203496466-5b4d1b9f-6e62-49f8-b405-a9f3f2e5efca.png"> </img>
 
+<h3>Kaan Adalılar</h3>
+
+<h3>Emirhan Özdemir</h3>
+
+<h3>Şevval Karadeniz</h3>
