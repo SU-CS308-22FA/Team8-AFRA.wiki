@@ -17,7 +17,8 @@
 
 <h3>Şevval Karadeniz</h3>
 <img src="https://user-images.githubusercontent.com/106749281/203499235-d367e1c5-0dd2-422b-bbbc-8bde34a9e260.png"> </img>
-<img src="https://user-images.githubusercontent.com/106749281/203499243-4b5f1aa6-5a8f-4311-aa7b-42becee7971f.png"> </img>
+<img src="https://user-images.githubusercontent.com/106749281/203499409-a92c9c73-b4a6-491b-bfcc-d18d54adcd26.png"> </img>
+
 
 
 
